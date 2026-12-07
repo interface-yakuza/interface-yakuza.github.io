@@ -1,9 +1,11 @@
 {
  "formato": 1,
- "versao": "v1.2.1",
- "data": "2026-12-03",
+ "versao": "v1.2.2",
+ "data": "2026-12-07",
  "novidades": [
-  "Mais vermelho do clã: botões, bordas, barra de skills, chat e caixas de pergunta",
-  "Aviso de carta nova inteiro no minimapa, logo abaixo do horário, nos três tamanhos"
+  "Cadeado na barra de skills, como no jogo original",
+  "Rótulo \"bônus\" visível em qualquer escala do Windows",
+  "Aviso de versão nova conferido por assinatura, como as atualizações automáticas",
+  "Página mais curta: histórico de versões e problemas comuns recolhidos"
  ]
 }
