@@ -199,7 +199,8 @@ details.mais[open] > summary { margin-bottom: 6px; }
 
 @media (max-width: 480px) {
   body { font-size: 1rem; }
-  .acoes .botao { width: 100%; }
+  .acoes .botao { width: 100%; flex-wrap: wrap; }
+  .acoes .botao small { white-space: nowrap; }
   .arquivo-download { padding: 14px 12px; }
   .arquivo-tamanho { margin-left: 0; }
   .arquivo-botoes .botao { flex-basis: 100%; }
@@ -214,6 +215,7 @@ details.mais[open] > summary { margin-bottom: 6px; }
 /* Instalador */
 .instalador { max-width: 840px; margin: 22px auto 28px; padding: 20px 22px; text-align: left; background: var(--painel); border: 1px solid var(--vermelho); }
 .instalador h3 { font-size: 1.35rem; }
+.aviso-suspenso li { margin: 6px 0; }
 .instalador .arquivo-botoes { margin: 14px 0 10px; }
 .instalador .botao { text-align: center; }
 .instalador details { border-top: 1px solid var(--linha); padding: 10px 0; }

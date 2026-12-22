@@ -1,11 +1,11 @@
 {
  "formato": 1,
- "versao": "v1.2.2",
- "data": "2026-12-07",
+ "versao": "v1.3.0-beta",
+ "data": "2026-12-21",
  "novidades": [
-  "Cadeado na barra de skills, como no jogo original",
-  "Rótulo \"bônus\" visível em qualquer escala do Windows",
-  "Aviso de versão nova conferido por assinatura, como as atualizações automáticas",
-  "Página mais curta: histórico de versões e problemas comuns recolhidos"
+  "Interface Yakuza reconstruída sobre os novos arquivos do jogo para a maior atualização do The Classic PW",
+  "Mapa detalhado com materiais do servidor e progresso da forja corrigido",
+  "Criador de Builds acessível nas duas posições da barra",
+  "Janelas de negociação e aprendizado de habilidades revisadas"
  ]
 }
