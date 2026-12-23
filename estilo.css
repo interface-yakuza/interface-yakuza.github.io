@@ -39,9 +39,13 @@ h3 { font: 700 1.2rem/1.3 var(--sistema); color: var(--creme); }
 .topo nav a:hover { color: #fff; text-decoration: underline; text-decoration-color: var(--vermelho); text-underline-offset: 5px; }
 .topo-baixar { padding: 5px 14px; background: var(--vermelho); color: #fff; font-weight: 700; font-size: .92rem; text-decoration: none; }
 .topo-baixar:hover { background: #f51f29; }
+.topo-github { padding: 4px 13px; border: 1px solid var(--creme); color: var(--creme); font-weight: 700; font-size: .92rem; text-decoration: none; }
+.topo-github:hover { background: var(--creme); color: #000; }
+.topo-github, .topo-baixar { display: inline-flex; align-items: center; gap: 7px; }
+.topo-github svg, .topo-baixar svg { flex: none; width: 16px; height: 16px; }
 
 /* Hero */
-.hero { display: flex; flex-direction: column; min-height: calc(100svh - 52px); background: #000; }
+.hero { position: relative; display: flex; flex-direction: column; min-height: calc(100svh - 52px); background: #000; }
 .hero picture { flex: 1 1 0; min-height: 0; display: flex; position: relative; }
 .hero picture::after { content: ""; position: absolute; inset: auto 0 0; height: 170px; background: linear-gradient(transparent, #000 calc(100% - 56px)); }
 /* De fora a fora, ancorada no alto para a cabeça e a lua não cortarem em telas largas. */
@@ -51,6 +55,14 @@ h3 { font: 700 1.2rem/1.3 var(--sistema); color: var(--creme); }
 .chapeu { margin: 0; color: var(--creme); font-weight: 700; font-size: clamp(.9rem, 2.4vw, 1.15rem); letter-spacing: .04em; }
 h1 { margin: 2px 0 12px; color: #fff; font-size: clamp(2.5rem, 7vw, 3.8rem); }
 .acoes { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+/* Destaque sobre a arte inicial: discreto, com um brilho que passa pelo texto e um ponto que pulsa */
+.destaque { position: absolute; z-index: 1; top: 14px; left: 0; right: 0; width: fit-content; max-width: calc(100% - 24px); margin: 0 auto; display: flex; align-items: center; gap: 10px; padding: 6px 18px; border: 1px solid rgba(245, 232, 200, .22); border-radius: 22px; background: rgba(5, 4, 4, .66); color: var(--creme); font-size: clamp(.84rem, 1.6vw, .98rem); font-weight: 600; line-height: 1.35; text-align: center; text-wrap: balance; animation: destaque-entra .8s ease-out both; }
+.destaque strong { font-weight: 800; color: transparent; background: linear-gradient(100deg, #ffd76a 40%, #fff 50%, #ffd76a 60%) 100% 0 / 260% 100%; -webkit-background-clip: text; background-clip: text; animation: destaque-brilho 3.6s ease-in-out infinite; }
+.destaque-ponto { flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--vermelho); animation: destaque-pulso 1.8s ease-out infinite; }
+@keyframes destaque-entra { from { opacity: 0; transform: translateY(-10px); } }
+@keyframes destaque-brilho { 0%, 35% { background-position: 100% 0; } 75%, 100% { background-position: 0 0; } }
+@keyframes destaque-pulso { from { box-shadow: 0 0 0 0 rgba(225, 10, 20, .8); } 70%, to { box-shadow: 0 0 0 9px rgba(225, 10, 20, 0); } }
+@media (prefers-reduced-motion: reduce) { .destaque, .destaque strong, .destaque-ponto { animation: none; } }
 
 .botao { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 48px; padding: 8px 24px; background: var(--vermelho); border: 2px solid var(--vermelho); color: #fff; font-weight: 800; font-size: 1.05rem; text-decoration: none; transition: background .15s, border-color .15s; }
 .botao:hover { background: #f51f29; border-color: #f51f29; }
@@ -156,6 +168,13 @@ details.mais[open] > summary { margin-bottom: 6px; }
 .dados dd { margin: 0; }
 .hash { font-size: .82em; }
 
+/* Código aberto */
+.codigo-aberto p, .codigo-aberto ul { max-width: 760px; }
+.codigo-aberto ul { margin: 16px 0 24px; padding-left: 20px; }
+.codigo-aberto li { margin: 6px 0; }
+.codigo-aberto li::marker { color: var(--vermelho); }
+.codigo-aberto strong { color: var(--creme); }
+
 /* Recrutamento */
 .recrutamento { margin-top: clamp(48px, 7vw, 84px); background: var(--painel); border-bottom: 1px solid var(--linha); }
 .recrutamento-texto { max-width: 760px; margin: 0 auto; padding: clamp(36px, 5vw, 60px) 20px; text-align: center; }
@@ -179,7 +198,8 @@ details.mais[open] > summary { margin-bottom: 6px; }
 @media (max-width: 900px) {
   .passos { grid-template-columns: 1fr; }
   .topo nav { display: none; }
-  .topo-baixar { margin-left: auto; }
+  .topo-github { margin-left: auto; }
+  .topo-baixar { margin-left: -12px; }
 }
 
 @media (max-width: 700px) {

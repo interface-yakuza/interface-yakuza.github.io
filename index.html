@@ -31,10 +31,12 @@
     <a href="#problemas">Problemas</a>
     <a href="#recrutamento">Recrutamento</a>
   </nav>
-  <a class="topo-baixar" href="#download">Baixar</a>
+  <a class="topo-github" href="#codigo-aberto"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>GitHub</a>
+  <a class="topo-baixar" href="#download"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>Baixar</a>
 </header>
 
 <section class="hero" id="inicio">
+  <p class="destaque"><span class="destaque-ponto" aria-hidden="true"></span><span>Primeira interface <strong>100% compatível</strong> com a mega atualização</span></p>
   <picture>
     <source media="(max-width: 700px)" srcset="img/hero-p.webp">
     <img src="img/hero.webp" alt="Arte Yakuza: homem de costas com tatuagem de dragão, diante da lua vermelha" width="1536" height="810" fetchpriority="high">
@@ -43,7 +45,8 @@
     <p class="chapeu">Clã Yakuza · The Classic PW 1.2.6</p>
     <h1>Interface Yakuza</h1>
     <div class="acoes">
-      <a class="botao" href="#instalador">Baixar o instalador v1.3.0-beta <small>177 MB</small></a><a class="botao botao-linha" href="#instalacao">Como instalar</a>
+      <a class="botao" href="#instalador">Baixar o instalador v1.3.0-beta2 <small>177 MB</small></a>
+      <a class="botao botao-linha" href="#instalar-avulsos">Ou use os arquivos avulsos</a>
     </div>
   </div>
 </section>
@@ -51,14 +54,17 @@
 <main id="conteudo">
 <section class="secao" id="recursos">
   <h2>O que vem na interface</h2>
-<div class="porque"><h3>Por que o instalador</h3><p>O instalador de 177 MB usa os arquivos do seu jogo e grava apenas o que muda.</p><ul><li><strong>Mais leve:</strong> baixa só as diferenças e reaproveita os arquivos do seu jogo.</li><li><strong>Do seu jeito:</strong> minimapa, visual de cada painel, efeitos e skins, escolhidos um a um.</li><li><strong>Recursos exclusivos:</strong> anéis das torres, skins de armas, Yokebones, resolução e Caça ao Tesouro.</li><li><strong>Sem dor de cabeça:</strong> mude as opções, repare depois do launcher e desfaça com um clique.</li></ul></div>
+  <div class="caminhos" data-abas="O que vem na interface">
+  <div class="caminho" id="recursos-instalador" data-rotulo="Instalador">
+  <h3 class="caminho-titulo">No instalador</h3>
+<div class="porque"><h3>Por que o instalador</h3><ul><li><strong>Mais leve:</strong> usa os arquivos que você já tem no jogo, baixa só as diferenças e grava só o que muda.</li><li><strong>Do seu jeito:</strong> minimapa, visual de cada painel, efeitos e skins, escolhidos um a um.</li><li><strong>Recursos exclusivos:</strong> anéis das torres, skins de armas, Yokebones, resolução e Caça ao Tesouro.</li><li><strong>Sem dor de cabeça:</strong> mude as opções, repare depois do launcher e desfaça com um clique.</li></ul></div>
 <h3 class="bloco-titulo">A interface</h3>
 <div class="opcoes-grade">
 <article class="opcao-cartao"><div class="opcao-texto"><h3>Mapas que ajudam de verdade</h3><p>As informações principais ficam nos próprios mapas do jogo.</p><ul><li><strong>17 world bosses por tier</strong> (T1, T2, T3 e a Rainha dos Ossos), com legenda no mapa.</li><li><strong>Mapa do Tesouro</strong> funcionando no minimapa, como no jogo original.</li></ul></div></article>
-<article class="opcao-cartao"><div class="opcao-texto"><h3>UI personalizada</h3><p>Moderna e temática, pensada para o dia a dia no jogo.</p><ul><li><strong>Barra de skills estendida.</strong></li><li><strong>Painéis</strong> de inventário, personagem, clã e equipe.</li><li><strong>HP, MP, EXP e chi</strong> redesenhados e <strong>menu de grupo</strong> com ícones de classe modernos.</li></ul></div></article>
+<article class="opcao-cartao"><div class="opcao-texto"><h3>UI personalizada</h3><p>Moderna e temática, pensada para o dia a dia no jogo.</p><ul><li><strong>HP dos mobs.</strong></li><li><strong>Painéis</strong> de inventário, personagem, clã e equipe.</li><li><strong>HP, MP, EXP e chi</strong> redesenhados e <strong>menu de grupo</strong> com ícones de classe modernos.</li></ul></div></article>
 <article class="opcao-cartao"><div class="opcao-texto"><h3>18 telas de carregamento</h3><p>Artes exclusivas com a identidade do clã, em 4:3, 5:4 e 16:9.</p></div></article>
 </div>
-<div class="configurador"><h3>O Configurador, aba por aba</h3><p class="configurador-intro">O instalador traz o Configurador Yakuza: é nele que você escolhe as opções, na instalação e quando quiser mudar.</p>
+<div class="configurador"><p class="selo-linha"><span class="selo-recurso selo-instalador">Só no instalador</span></p><h3>O Configurador, aba por aba</h3><p class="configurador-intro">O instalador traz o Configurador Yakuza: é nele que você escolhe as opções, na instalação e quando quiser mudar.</p>
 <article class="aba-cartao" id="aba-interface"><figure class="aba-print"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/print-interface-0.webp"><img src="img/print-interface.webp" alt="Aba Interface do Configurador Yakuza" width="714" height="567" loading="lazy" class="animado"></picture></figure><div class="aba-texto"><p class="aba-nome">Aba Interface</p><h4>Minimapa e visual da interface</h4><p>Minimapa original, compacto ou grande, com prévia na resolução do seu jogo, e o visual de cada painel: fundos, imagem do grupo, HP e MP e ícones de chi.</p><div class="previas previas-3"><figure><img src="img/previa-original.webp" alt="Original" width="251" height="304" loading="lazy"><figcaption>Original</figcaption></figure><figure><img src="img/previa-compacto.webp" alt="Compacto" width="251" height="304" loading="lazy"><figcaption>Compacto</figcaption></figure><figure><img src="img/previa-grande.webp" alt="Grande" width="251" height="304" loading="lazy"><figcaption>Grande</figcaption></figure></div></div></article>
 <article class="aba-cartao" id="aba-efeitos"><figure class="aba-print"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/print-efeitos-0.webp"><img src="img/print-efeitos.webp" alt="Aba Efeitos do Configurador Yakuza" width="714" height="567" loading="lazy" class="animado"></picture></figure><div class="aba-texto"><p class="aba-nome">Aba Efeitos</p><h4>Efeitos, anéis das torres e árvores</h4><p>Efeitos de atordoamento, bolhas e catapultas, os anéis das torres da TW (30 m, 35 m ou os dois) e árvores simplificadas, cada um ligado à parte.</p><div class="previas previas-1"><figure><img src="img/previa-aneis_2.webp" alt="Com 2 anéis" width="960" height="320" loading="lazy"><figcaption>Com 2 anéis</figcaption></figure></div></div></article>
 <article class="aba-cartao" id="aba-skins"><figure class="aba-print"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/print-skins-0.webp"><img src="img/print-skins.webp" alt="Aba Skins do Configurador Yakuza" width="714" height="567" loading="lazy" class="animado"></picture></figure><div class="aba-texto"><p class="aba-nome">Aba Skins</p><h4>Skins de armas</h4><p>Troque o visual das suas armas, e só você vê. Use o preset ou escolha qualquer arma do seu jogo.</p><ul><li><strong>Preset:</strong> as três bestas endgame com visual e animação de arco, um dos pedidos mais antigos.</li><li><strong>Modo Avançado:</strong> o visual de qualquer arma do seu jogo, entre os compatíveis, com ícones, filtros, exportar e importar.</li></ul>  <div class="grupo-skins"><h5 class="skins-grupo">Bestas com animação de arco</h5><ul class="lista-skins"><li class="skin"><p class="skin-arma">★Alma Estilhaçada</p><p class="skin-visual"><span>Novo visual:</span> Arco Andrômeda</p></li><li class="skin"><p class="skin-arma">★Supernova</p><p class="skin-visual"><span>Novo visual:</span> Arco da Águia Branca</p></li><li class="skin"><p class="skin-arma">★★Trovão Celestial</p><p class="skin-visual"><span>Novo visual:</span> Arco do Comensal da Morte</p></li></ul></div></div></article>
@@ -67,16 +73,77 @@
 <article class="aba-cartao" id="aba-tesouro"><figure class="aba-print"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/print-tesouro-0.webp"><img src="img/print-tesouro.webp" alt="Aba Caça ao Tesouro do Configurador Yakuza" width="714" height="567" loading="lazy" class="animado"></picture></figure><div class="aba-texto"><p class="aba-nome">Aba Caça ao Tesouro <span class="selo-recurso selo-bonus">bônus</span></p><h4>Coordenada do baú pelo print</h4><p>Na quest Caça ao Tesouro, recorte o mapa que ela mostra (Win+Shift+S) e cole na aba: o Configurador acha o lugar no mapa do seu jogo e mostra a coordenada do baú.</p><ul><li><strong>Coordenada pronta:</strong> com botão que copia no formato de cadastro (<code>161, 978</code>) e o lugar marcado no mapa colorido, com um círculo de busca.</li><li><strong>Funciona com qualquer tamanho de interface</strong> e com ou sem o tema: o mapa usado é o do seu próprio jogo.</li><li><strong>Só lê:</strong> não mexe em nenhum arquivo do jogo nem lê a memória dele; você entrega o print.</li></ul></div></article>
 <article class="aba-cartao" id="aba-resumo"><figure class="aba-print"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/print-resumo-0.webp"><img src="img/print-resumo.webp" alt="Aba Resumo do Configurador Yakuza" width="714" height="567" loading="lazy" class="animado"></picture></figure><div class="aba-texto"><p class="aba-nome">Aba Resumo</p><h4>Mudar, reparar e desfazer</h4><p>Tudo o que está instalado, num lugar só. Troque as opções, use <strong>Reparar</strong> quando o launcher trocar um arquivo e <strong>Desfazer</strong> para voltar o jogo ao que era antes.</p></div></article>
 </div>
+  </div>
+  <div class="caminho" id="recursos-avulsos" data-rotulo="Arquivos avulsos">
+  <h3 class="caminho-titulo">Nos arquivos avulsos</h3>
+<article class="feature"><img src="img/recurso-carregamento_04.webp" alt="" width="900" height="457" loading="lazy"><div><h3>Mapas que ajudam de verdade</h3><p>As informações principais ficam nos próprios mapas do jogo.</p><ul><li><strong>17 world bosses por tier</strong> (T1, T2, T3 e a Rainha dos Ossos), com legenda no mapa.</li><li><strong>Mapa detalhado</strong> com os materiais do servidor.</li><li><strong>Minimapa compacto</strong>, um meio-termo entre o original e o grande, com as direções em vermelho.</li><li><strong>Mapa do Tesouro</strong> funcionando no minimapa, como no jogo original.</li></ul></div></article>
+<article class="feature"><img src="img/recurso-carregamento_07.webp" alt="" width="900" height="457" loading="lazy"><div><h3>UI personalizada</h3><p>Moderna e temática, pensada para o dia a dia no jogo.</p><ul><li><strong>HP dos mobs.</strong></li><li><strong>Painéis</strong> de inventário, personagem, clã e equipe.</li><li><strong>HP, MP, EXP e chi</strong> redesenhados e <strong>menu de grupo</strong> com ícones de classe modernos.</li><li><strong>Login e seleção de personagem</strong> com os botões no estilo do clã.</li><li><strong>Opcionais:</strong> efeitos de atordoamento, bolhas e catapulta (<code>gfx.pck</code>) e árvores simplificadas (<code>trees.pck</code>).</li></ul></div></article>
+<article class="feature"><img src="img/recurso-carregamento_14.webp" alt="" width="900" height="457" loading="lazy"><div><h3>18 telas de carregamento</h3><p>Artes exclusivas com a identidade do clã, em 4:3, 5:4 e 16:9.</p></div></article>
+  </div>
+  </div>
 </section>
 
 
 
+<section class="secao" id="comparar">
+  <h2>Qual escolher?</h2>
+  <p class="intro">Os dois instalam a mesma interface. O instalador deixa escolher cada opção e cuida do resto; com os arquivos avulsos, é só copiar arquivos.</p>
+  <table class="comparacao">
+    <thead><tr><th scope="col"><span class="oculto">Item</span></th><th scope="col">Instalador</th><th scope="col">Arquivos avulsos</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Download</th><td data-rotulo="Instalador">Um arquivo, 177 MB</td><td data-rotulo="Arquivos avulsos">4 arquivos, 1,77 GB ao todo</td></tr>
+      <tr><th scope="row">Minimapa</th><td data-rotulo="Instalador">Original, compacto ou grande</td><td data-rotulo="Arquivos avulsos">Só o compacto</td></tr>
+      <tr><th scope="row">Fundos dos painéis</th><td data-rotulo="Instalador">Original, Tinta ou Sombra, painel por painel</td><td data-rotulo="Arquivos avulsos">Só o Tinta</td></tr>
+      <tr><th scope="row">Imagem do grupo</th><td data-rotulo="Instalador">Torii, Katanas, Dragão ou nenhuma</td><td data-rotulo="Arquivos avulsos">Só o Dragão</td></tr>
+      <tr><th scope="row">HP, MP e ícones de chi</th><td data-rotulo="Instalador">Você escolhe o estilo</td><td data-rotulo="Arquivos avulsos">HP e MP YAKUZA; chi original</td></tr>
+      <tr><th scope="row">Efeitos visuais</th><td data-rotulo="Instalador">Você escolhe um a um</td><td data-rotulo="Arquivos avulsos">Todos juntos no <code>gfx.pck</code>, opcional</td></tr>
+      <tr><th scope="row">Árvores simplificadas</th><td data-rotulo="Instalador">Se você quiser</td><td data-rotulo="Arquivos avulsos">Opcional, no <code>trees.pck</code></td></tr>
+      <tr><th scope="row">Anéis das torres</th><td data-rotulo="Instalador">Nenhum, o de 30 m, o de 35 m ou os 2</td><td data-rotulo="Arquivos avulsos">Não tem</td></tr>
+      <tr><th scope="row">Skins de armas</th><td data-rotulo="Instalador">Preset das bestas ou modo Avançado (qualquer arma)</td><td data-rotulo="Arquivos avulsos">Não tem</td></tr>
+      <tr><th scope="row">Proteção no launcher</th><td data-rotulo="Instalador">Automática</td><td data-rotulo="Arquivos avulsos">Editar o <code>config.ini</code> à mão</td></tr>
+      <tr><th scope="row">Depois de uma atualização do launcher</th><td data-rotulo="Instalador">Reparar com um clique</td><td data-rotulo="Arquivos avulsos">Copiar os arquivos de novo</td></tr>
+      <tr><th scope="row">Desfazer</th><td data-rotulo="Instalador">Com um clique</td><td data-rotulo="Arquivos avulsos">Repor o backup à mão</td></tr>
+      <tr><th scope="row">Programa (<code>.exe</code>)</th><td data-rotulo="Instalador">O instalador e o Configurador Yakuza</td><td data-rotulo="Arquivos avulsos">Nenhum <code>.exe</code>: é só copiar arquivos</td></tr>
+    </tbody>
+  </table>
+</section>
+
 <section class="secao" id="instalacao">
   <h2>Como instalar</h2>
-<ol class="passos"><li><h3>Baixe e feche tudo</h3><p>Baixe o instalador na seção <a href="#instalador">Baixar</a>. Depois, feche o jogo e o launcher.</p></li>
-<li><h3>Abra o instalador</h3><p>Se o Windows mostrar "editor desconhecido", confira o arquivo como explicado em <a href="#instalador">Baixar</a> antes de continuar. Siga as telas até abrir o Configurador Yakuza.</p></li>
+  <div class="caminhos" data-abas="Como instalar">
+  <div class="caminho" id="instalar-instalador" data-rotulo="Instalador">
+  <h3 class="caminho-titulo">Com o instalador</h3>
+  <ol class="passos">
+<li><h3>Baixe e feche tudo</h3><p>Baixe o instalador na seção <a href="#instalador">Baixar</a>. Depois, feche o jogo e o launcher.</p></li>
+<li><h3>Abra o instalador</h3><p>O Windows pode mostrar "O Windows protegeu o computador", com "editor desconhecido". Isso é esperado, porque o instalador ainda não tem assinatura digital, que é paga. Clique em <strong>Mais informações</strong> e depois em <strong>Executar assim mesmo</strong>. Se quiser confirmar antes que o arquivo é o nosso, veja como em <a href="#instalador">Baixar</a>. Depois, siga as telas até abrir o Configurador Yakuza.</p></li>
 <li><h3>Escolha e aplique</h3><p>Confirme a pasta do jogo e ligue as opções que quiser: no início, o minimapa é o original e os opcionais vêm desligados. Depois, aplique.</p></li>
-<li><h3>Confira no jogo</h3><p>Abra o jogo. Você deve ver as telas de carregamento Yakuza e, ao apertar <code>M</code>, os world bosses marcados no mapa. Para mudar, reparar ou desfazer, abra o Configurador Yakuza de novo.</p></li></ol>
+<li><h3>Confira no jogo</h3><p>Abra o jogo. Você deve ver as telas de carregamento Yakuza e, ao apertar <code>M</code>, os world bosses marcados no mapa. Para mudar, reparar ou desfazer, abra o Configurador Yakuza de novo.</p></li>
+  </ol>
+  </div>
+  <div class="caminho" id="instalar-avulsos" data-rotulo="Arquivos avulsos">
+  <h3 class="caminho-titulo">Com os arquivos avulsos</h3>
+  <p class="intro">Com os arquivos avulsos, é só copiar arquivos, sem nenhum <code>.exe</code>.</p>
+  <ol class="passos">
+<li><h3>Baixe e feche tudo</h3><p>Baixe o <code>interfaces.pck</code> e o <code>surfaces.pck</code> na seção <a href="#download">Baixar</a>. Se quiser os efeitos e as árvores simplificadas, baixe também o <code>gfx.pck</code> e o <code>trees.pck</code>. Depois, feche o jogo e o launcher. Tenha pelo menos 2 GB livres no disco, ou 4 GB com os opcionais, somando os arquivos baixados e o backup.</p></li>
+<li><h3>Encontre a pasta do jogo</h3><p>É a pasta <code>The Classic PW 1.2.6</code>, a mesma que contém o <code>ElementClient.exe</code>, dentro de onde você instalou o The Classic Games.</p></li>
+<li><h3>Faça o backup</h3><p>Copie da pasta do jogo para uma pasta de backup os mesmos arquivos que você baixou. É ela que permite desfazer a instalação. Se você já usa a interface, guarde o backup dos arquivos originais que já tem: não o substitua.</p></li>
+<li><h3>Proteja a interface no launcher</h3><p>Abra o <code>config.ini</code>, na pasta do <code>The Classic Games Launcher.exe</code>, e deixe estas linhas assim, adicionando-as se não existirem: <code>NO_UPDATE_INTERFACES_PCK_PW126=true</code> e <code>NO_UPDATE_SURFACES_PCK_PW126=true</code>. O <code>gfx.pck</code> e o <code>trees.pck</code> não têm essa proteção: depois de um reparo do launcher, copie-os de novo; depois de uma atualização do servidor, espere a próxima versão da interface.</p></li>
+<li><h3>Copie os arquivos</h3><p>Copie os arquivos baixados para a pasta do jogo, aceitando substituir os atuais. O <code>interfaces.pck</code> e o <code>surfaces.pck</code> vão sempre juntos, da mesma versão; o <code>gfx.pck</code> e o <code>trees.pck</code> são opcionais. Para atualizar, repita este passo com os arquivos novos.</p></li>
+<li><h3>Confira no jogo</h3><p>Abra o jogo. Você deve ver as telas de carregamento Yakuza e, ao apertar <code>M</code>, os world bosses marcados no mapa.</p></li>
+<li><h3>Quando o jogo atualizar</h3><p>Com a proteção ligada, o launcher não atualiza o <code>interfaces.pck</code> e o <code>surfaces.pck</code>. Se o servidor mudar a interface, troque as duas linhas do <code>config.ini</code> para <code>false</code>, atualize pelo launcher e espere uma versão da interface feita para os arquivos novos antes de copiar de novo.</p></li>
+  </ol>
+  <h3 class="tabela-titulo">O que cada arquivo faz</h3>
+  <table class="arquivos">
+    <thead><tr><th scope="col">Arquivo</th><th scope="col">O que faz</th><th scope="col">Instalação</th><th scope="col">Destino</th><th scope="col">Tamanho</th></tr></thead>
+    <tbody>
+<tr><th scope="row"><code>surfaces.pck</code></th><td data-rotulo="O que faz">Artes da interface: telas de carregamento, painéis, ícones, mapas e os botões de login e seleção de personagem.</td><td data-rotulo="Instalação">Obrigatório</td><td data-rotulo="Destino">Pasta do jogo</td><td data-rotulo="Tamanho">403 MB</td></tr>
+<tr><th scope="row"><code>interfaces.pck</code></th><td data-rotulo="O que faz">Layout das janelas e cores dos textos, como os nomes das skills.</td><td data-rotulo="Instalação">Obrigatório</td><td data-rotulo="Destino">Pasta do jogo</td><td data-rotulo="Tamanho">3,5 MB</td></tr>
+<tr><th scope="row"><code>gfx.pck</code></th><td data-rotulo="O que faz">Efeitos visuais: atordoamento, bolhas do sacerdote e catapulta.</td><td data-rotulo="Instalação">Opcional</td><td data-rotulo="Destino">Pasta do jogo</td><td data-rotulo="Tamanho">987 MB</td></tr>
+<tr><th scope="row"><code>trees.pck</code></th><td data-rotulo="O que faz">Simplifica as árvores dos cenários para melhor visualização.</td><td data-rotulo="Instalação">Opcional</td><td data-rotulo="Destino">Pasta do jogo</td><td data-rotulo="Tamanho">378 MB</td></tr>
+    </tbody>
+  </table>
+  </div>
+  </div>
 </section>
 
 <section class="secao" id="problemas">
@@ -86,13 +153,14 @@
 <details><summary>As skins de armas sumiram depois de uma atualização.</summary><p>O servidor ou o launcher trocou o <code>elements.data</code>. Feche o jogo, abra o Configurador Yakuza e use <strong>Reparar</strong>: ele aplica as skins de novo no arquivo novo.</p></details>
 <details><summary>As torres aparecem como ERR.</summary><p>O launcher repôs só uma parte dos arquivos dos anéis. Feche o jogo e use <strong>Reparar</strong> no Configurador Yakuza.</p></details>
 <details><summary>O instalador diz que não dá para aplicar os anéis ou as skins.</summary><p>O servidor mudou as torres ou as armas desde a última versão. Desligue essa opção para instalar o resto, ou espere a próxima versão da interface.</p></details>
-<details class="mais"><summary>Ver mais problemas (10)</summary>
+<details class="mais"><summary>Ver mais problemas (11)</summary>
 <details><summary>Posso usar o instalador por cima dos arquivos avulsos?</summary><p>Pode. Ele reconhece a interface instalada com os arquivos avulsos. Ao desfazer, o jogo volta a ela; para o original do servidor, use o reparo do launcher.</p></details>
-<details><summary>A interface ou os efeitos sumiram. E agora?</summary><p>Feche o jogo e o launcher. Abra o Configurador e escolha Reparar.</p></details>
-<details><summary>Copiei o elements.data de uma versão anterior da interface. E agora?</summary><p>Use o reparo do launcher para recuperar os arquivos do servidor. Feche o launcher e reaplique a interface pelo Configurador.</p></details>
-<details><summary>Como volto para a interface original?</summary><p>Feche o jogo e o launcher e use Desfazer no Configurador.</p></details>
-<details><summary>O download parou no meio. O que faço?</summary><p>Baixe o instalador novamente e confira o SHA-256.</p></details>
-<details><summary>Como confiro se o arquivo baixou certo?</summary><p>Abra o PowerShell na pasta do download e use o comando indicado junto ao instalador. Compare o resultado com o SHA-256 publicado.</p></details>
+<details><summary>A interface ou os efeitos sumiram. E agora?</summary><p>Feche o jogo e o launcher. Pelo instalador, abra o Configurador e escolha <strong>Reparar</strong>. Com os arquivos avulsos, confira as duas linhas do <code>config.ini</code> e copie os arquivos de novo.</p></details>
+<details><summary>Copiei o elements.data de uma versão anterior da interface. E agora?</summary><p>Use o reparo do launcher para recuperar os arquivos do servidor. Depois, feche o launcher e instale a interface de novo.</p></details>
+<details><summary>Como volto para a interface original?</summary><p>Feche o jogo e o launcher. Pelo instalador, use <strong>Desfazer</strong> no Configurador. Com os arquivos avulsos, copie de volta os arquivos do backup e troque as linhas de proteção do <code>config.ini</code> para <code>false</code>.</p></details>
+<details><summary>O jogo atualizou e as janelas ficaram estranhas. E agora?</summary><p>Os arquivos foram feitos para os do servidor na data de sincronização informada na seção de download. Volte para os arquivos originais (ou use <strong>Desfazer</strong> no Configurador), atualize pelo launcher e espere uma versão nova da interface.</p></details>
+<details><summary>O download parou no meio. O que faço?</summary><p>Baixe de novo pelo mesmo botão e confira o SHA-256.</p></details>
+<details><summary>Como confiro se o arquivo baixou certo?</summary><p>Abra o PowerShell na pasta do download e rode <code>Get-FileHash</code> seguido do nome do arquivo. Compare o resultado com o SHA-256 publicado na seção de download.</p></details>
 <details><summary>Emblemas ou ícones novos do servidor não aparecem.</summary><p>O pacote traz os arquivos do servidor até a data de sincronização informada na seção de download. O que veio depois só entra na próxima versão da interface.</p></details>
 <details><summary>Os outros jogadores veem a interface e os efeitos?</summary><p>Não. Tudo é local: só quem instalar a interface vê as mudanças.</p></details>
 <details><summary>Funciona em outras versões do The Classic?</summary><p>Não. A interface é só para o cliente The Classic PW 1.2.6.</p></details>
@@ -108,27 +176,30 @@
 <section class="secao secao-apos-banda download" id="download">
   <h2>Baixar a interface</h2>
   <dl class="dados">
-    <div><dt>Versão</dt><dd>v1.3.0-beta, de 21/12/2026</dd></div>
-    <div><dt>Sincronizada com o servidor</dt><dd>21/12/2026</dd></div>
+    <div><dt>Versão</dt><dd>v1.3.0-beta2, de 23/12/2026</dd></div>
+    <div><dt>Sincronizada com o servidor</dt><dd>23/12/2026</dd></div>
   </dl>
   <div class="instalador" id="instalador">
     <div class="arquivo-cabecalho"><h3>Instalador</h3><span class="selo-instalacao">Recomendado</span><span class="arquivo-tamanho">177 MB</span></div>
     <p>Um arquivo só, para Windows 10 e 11 de 64 bits. Você escolhe o tamanho do minimapa e os opcionais (veja <a href="#recursos">O que vem na interface</a>), e pode mudar, reparar ou desfazer quando quiser. Feche o jogo e o launcher antes.</p>
-    <div class="arquivo-botoes"><a class="botao" href="https://github.com/interface-yakuza/interface-yakuza/releases/download/v1.3.0-beta/Instalador-Yakuza-v1.3.0-beta.exe" target="_blank" rel="noopener noreferrer">Baixar instalador · GitHub</a></div>
-    <p class="arquivo-hash">SHA-256 <code class="hash">91276cff2164e39906e683d32df32baba0da9066e9d6d1b7de9259075282be7c</code></p>
+    <div class="arquivo-botoes"><a class="botao" href="https://github.com/interface-yakuza/interface-yakuza/releases/download/v1.3.0-beta2/Instalador-Yakuza-v1.3.0-beta2.exe" target="_blank" rel="noopener noreferrer">Baixar instalador · GitHub</a></div>
+    <p class="arquivo-hash">SHA-256 <code class="hash">a642a5e1552a776981d51bceec71344bfc288c789370c3272f111e34ad2c7166</code></p>
     
     <details><summary>O Windows mostrou "editor desconhecido". E agora?</summary>
       <p>O Windows mostra esse aviso quando não consegue identificar quem criou o programa. O instalador Yakuza ainda não tem assinatura digital. É possível conferir se o arquivo é o mesmo que publicamos em três passos.</p>
       <ol>
         <li>Abra a pasta onde salvou o instalador. Clique na barra de endereço, digite <code>powershell</code> e pressione <strong>Enter</strong>.</li>
-        <li>Copie o comando abaixo, cole na janela que abriu e pressione <strong>Enter</strong>.<p><code>Get-FileHash .\Instalador-Yakuza-v1.3.0-beta.exe</code></p><button class="copiar" type="button" data-copiar="Get-FileHash .\Instalador-Yakuza-v1.3.0-beta.exe" hidden>Copiar comando</button></li>
+        <li>Copie o comando abaixo, cole na janela que abriu e pressione <strong>Enter</strong>.<p><code>Get-FileHash .\Instalador-Yakuza-v1.3.0-beta2.exe</code></p><button class="copiar" type="button" data-copiar="Get-FileHash .\Instalador-Yakuza-v1.3.0-beta2.exe" hidden>Copiar comando</button></li>
         <li>Compare o código que aparece na coluna <strong>Hash</strong> com o <strong>SHA-256</strong> desta página. Letras maiúsculas e minúsculas valem o mesmo.</li>
       </ol>
       <p>Se os códigos forem iguais, você baixou o arquivo oficial. Basta voltar ao aviso e clicar em <strong>Mais informações</strong> e depois em <strong>Executar assim mesmo</strong>.</p>
     </details>
     <details><summary>O programa usa a internet?</summary><p>A instalação não baixa nada e funciona sem internet. Ao abrir, o Configurador consulta este site para saber se há versão nova. Por padrão, ele mesmo baixa a versão nova do GitHub, confere a assinatura de cada arquivo e instala quando você reabrir; o jogo só muda quando você aplicar. Nada do seu PC é enviado. No painel dele você escolhe <strong>Atualizar automaticamente</strong>, <strong>Só avisar</strong> ou <strong>Não verificar</strong> (nenhum acesso à internet).</p></details>
   </div>
-  
+  <h3 class="tabela-titulo">Arquivos avulsos</h3><ul class="orientacao-download"><li><strong>Primeira instalação:</strong> baixe os arquivos obrigatórios e os opcionais que quiser.</li></ul><div class="lista-arquivos">    <article class="arquivo-download"><div class="arquivo-cabecalho"><code class="arquivo-nome">surfaces.pck</code><span class="selo-instalacao">Obrigatório</span><span class="selo-mudou">Mudou nesta versão</span><span class="arquivo-tamanho">403 MB</span></div><p class="arquivo-hash">SHA-256 <code class="hash">f2942ce97a59e43f3fb61ce070b475443c35b11582f756773091474b8a3f5b67</code></p><div class="arquivo-botoes"><a class="botao" href="https://github.com/interface-yakuza/interface-yakuza/releases/download/v1.3.0-beta2/surfaces.pck" target="_blank" rel="noopener noreferrer">Baixar · GitHub</a></div></article>
+    <article class="arquivo-download"><div class="arquivo-cabecalho"><code class="arquivo-nome">interfaces.pck</code><span class="selo-instalacao">Obrigatório</span><span class="selo-mudou">Mudou nesta versão</span><span class="arquivo-tamanho">3,5 MB</span></div><p class="arquivo-hash">SHA-256 <code class="hash">13797a0b18c34d8c6eb38820dcb02604caee4b0010c54bcdcd02390c74e13976</code></p><div class="arquivo-botoes"><a class="botao" href="https://github.com/interface-yakuza/interface-yakuza/releases/download/v1.3.0-beta2/interfaces.pck" target="_blank" rel="noopener noreferrer">Baixar · GitHub</a></div></article>
+    <article class="arquivo-download"><div class="arquivo-cabecalho"><code class="arquivo-nome">gfx.pck</code><span class="selo-instalacao">Opcional</span><span class="selo-mudou">Mudou nesta versão</span><span class="arquivo-tamanho">987 MB</span></div><p class="arquivo-hash">SHA-256 <code class="hash">742e88de58f51b346063f1dff74f37fd19a33741f2756fa969094ccb86802bda</code></p><div class="arquivo-botoes"><a class="botao" href="https://github.com/interface-yakuza/interface-yakuza/releases/download/v1.3.0-beta2/gfx.pck" target="_blank" rel="noopener noreferrer">Baixar · GitHub</a></div></article>
+    <article class="arquivo-download"><div class="arquivo-cabecalho"><code class="arquivo-nome">trees.pck</code><span class="selo-instalacao">Opcional</span><span class="selo-mudou">Mudou nesta versão</span><span class="arquivo-tamanho">378 MB</span></div><p class="arquivo-hash">SHA-256 <code class="hash">4ac6a269cc64bb6e873571422750fa02ed2843fd49f4504c60b469c9a5630732</code></p><div class="arquivo-botoes"><a class="botao" href="https://github.com/interface-yakuza/interface-yakuza/releases/download/v1.3.0-beta2/trees.pck" target="_blank" rel="noopener noreferrer">Baixar · GitHub</a></div></article></div>
   <p class="aviso-download">Se o download parar no meio, baixe de novo e confira o SHA-256.</p>
 </section>
 
@@ -144,14 +215,27 @@
 <div class="recrutamento-texto"><p class="recrutamento-chamada">Estamos recrutando</p><h2>Junte-se ao Clã Yakuza</h2><p>Procura um clã no The Classic PW 1.2.6? A Yakuza está de portas abertas para novos jogadores com foco no competitivo.</p><ol><li>Entre no The Classic PW 1.2.6.</li><li>Procure um staff do clã Yakuza no jogo.</li><li>Peça o seu convite.</li></ol></div>
 </section>
 
+<section class="secao codigo-aberto" id="codigo-aberto">
+  <h2>Código aberto</h2>
+  <p><strong>Transparência faz parte do projeto:</strong> tudo o que o instalador e o Configurador Yakuza fazem pode ser conferido e analisado por qualquer pessoa. O código deles, o que monta a interface e o desta página estão no GitHub, sob a licença MIT.</p>
+  <ul>
+    <li><strong>Nada escondido:</strong> o que é lido, alterado e desfeito nos arquivos do seu jogo está escrito no código.</li>
+    <li><strong>Privacidade:</strong> nada do seu PC é enviado, e a consulta por versão nova pode ser desligada.</li>
+    <li><strong>Sob o seu controle:</strong> cada mudança feita pelo instalador fica registrada e pode ser desfeita.</li>
+    <li><strong>Sem vínculo oficial:</strong> os arquivos do jogo pertencem aos seus donos e não são cobertos pela licença.</li>
+  </ul>
+  <a class="botao" href="https://github.com/interface-yakuza/interface-yakuza" target="_blank" rel="noopener noreferrer">Ver o código no GitHub</a>
+</section>
+
 <section class="secao" id="mudancas">
   <h2>Histórico de versões</h2>
   <div class="historico">
 <ul class="changelog">
-<li><strong>v1.3.0-beta</strong> A Interface Yakuza está pronta para a maior atualização do The Classic PW. O servidor foi recompilado, e as mudanças foram tão grandes que reconstruímos a base da interface do zero. Usamos os novos arquivos do jogo para combinar os novos recursos do servidor com o visual Yakuza que você já conhece.</li>
+<li><strong>v1.3.0-beta2</strong> Os arquivos avulsos voltam: quem prefere copiar arquivos pode baixar o interfaces.pck e o surfaces.pck no site, com o mesmo visual que o instalador aplica por padrão e o minimapa compacto, e, se quiser, o gfx.pck (efeitos) e o trees.pck (árvores simplificadas). O visual padrão muda: fundos de equipe, inventário, personagem e clã em Tinta, Dragão no grupo e YAKUZA no HP e MP; no instalador, quem já escolheu mantém a escolha. O instalador continua sendo o caminho recomendado.</li>
 </ul>
-<details class="mais"><summary>Ver versões anteriores (7)</summary>
+<details class="mais"><summary>Ver versões anteriores (8)</summary>
 <ul class="changelog">
+<li><strong>v1.3.0-beta</strong> A Interface Yakuza está pronta para a maior atualização do The Classic PW. O servidor foi recompilado, e as mudanças foram tão grandes que reconstruímos a base da interface do zero. Usamos os novos arquivos do jogo para combinar os novos recursos do servidor com o visual Yakuza que você já conhece.</li>
 <li><strong>v1.2.2</strong> A segunda barra de skills ganha o cadeado do jogo original, ao lado das setas: com ele fechado, as skills da barra ficam travadas. O Configurador mostra o rótulo &quot;bônus&quot; da Caça ao Tesouro e o &quot;extensão&quot; das abas de extensão em qualquer escala do Windows, inclusive 125%. O aviso de versão nova passa a ser conferido por assinatura, como as atualizações automáticas. Na página, o histórico de versões e os problemas comuns ficam recolhidos, com um botão para ver o resto, e a animação da aba Interface mostra o botão de ampliar a prévia. Nos arquivos avulsos mudou só o interfaces.pck.</li>
 <li><strong>v1.2.1</strong> Mais vermelho do clã dentro do jogo: botões, bordas, barra de skills, ícones da barra principal, chat, barras de rolagem e caixas de pergunta, que ainda tinham dourado, azul ou verde, passam para o vermelho, com o mesmo desenho, luz e sombra. As telas de login e de seleção de personagem e os marcadores de localização continuam com as cores de sempre. No minimapa, o aviso de carta nova aparece inteiro, logo abaixo do ícone de horário, sem ficar escondido pelo mapa nem pelas coordenadas, nos três tamanhos. Nos arquivos avulsos mudaram só o surfaces.pck e o interfaces.pck.</li>
 <li><strong>v1.2.0</strong> Chega o instalador: um arquivo só, com três tamanhos de minimapa, visual de cada painel, imagem do grupo, HP/MP e chi, efeitos, árvores, anéis das torres e skins das três bestas, cada um à escolha, e com opções de mudar, reparar e desfazer. Nos arquivos avulsos, o minimapa passa a ser o compacto, um meio-termo entre o original e o grande, a tela de carregamento 5 ganha arte nova, o título e os botões da janela de grupo ficam logo acima da imagem, o selo do mapa de teleporte fica dentro do mapa, sem cobrir a borda, e o efeito do voo do coelho volta a ser o do servidor: mudaram o surfaces.pck, o interfaces.pck e o gfx.pck. Na aba Skins, o modo Avançado deixa trocar o visual de qualquer arma do seu jogo por outro compatível, com ícones, filtros, exportar e importar. O Configurador ganha a aba Caça ao Tesouro: cole o print do mapa da quest e veja a coordenada do baú.</li>
