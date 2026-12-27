@@ -1,9 +1,10 @@
 {
  "formato": 1,
- "versao": "v1.3.0-beta2",
- "data": "2026-12-23",
+ "versao": "v1.3.0",
+ "data": "2026-12-26",
  "novidades": [
-  "Arquivos avulsos de volta no site: interfaces.pck, surfaces.pck e, opcionais, gfx.pck e trees.pck",
-  "Novo visual padrão: fundos Tinta, Dragão no grupo e YAKUZA no HP e MP; quem já instalou mantém o que escolheu"
+  "Cabeçalho vermelho e título em português em mais 46 janelas, como Negociar GOLD",
+  "Remontar grupo responde ao clique direto, e o aviso de carta volta a aparecer nos minimapas original e compacto",
+  "Quadro do personagem: porcentagem de experiência ao lado do nível e a espada de PvP ativo ao lado da engrenagem"
  ]
 }
