@@ -1,10 +1,12 @@
 {
  "formato": 1,
- "versao": "v1.3.0",
- "data": "2026-12-26",
+ "versao": "v1.3.1",
+ "data": "2026-12-27",
  "novidades": [
-  "Cabeçalho vermelho e título em português em mais 46 janelas, como Negociar GOLD",
-  "Remontar grupo responde ao clique direto, e o aviso de carta volta a aparecer nos minimapas original e compacto",
-  "Quadro do personagem: porcentagem de experiência ao lado do nível e a espada de PvP ativo ao lado da engrenagem"
+  "Mais janelas em português: Personagem, Amigos, Troca, Mascotes, Aparência e outras, com o texto oficial quando existe",
+  "Equipe e Clã: botões realinhados, inclusive Mapa de treino e Desafiar clã",
+  "Configurador: \"Atualizar agora\" e \"Reparar agora\" dentro do próprio aviso; Reparar e Desfazer tudo no rodapé",
+  "Reparar também encontra e refaz arquivos da interface danificados, não só os trocados pelo launcher",
+  "Desfazer tudo também devolve a resolução trocada pelo Configurador e explica até onde volta"
  ]
 }
